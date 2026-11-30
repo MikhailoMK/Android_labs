@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Lab5</string>
+    <string name="btn_read">Читать</string>
+    <string name="btn_write">Писать</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="hint_text">Введите текст</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_age">Возраст</string>
+    <string name="hint_pass">Пароль</string>
+    <string name="student_names">Кузьмин М.Д., Кузьмин К.Д.\nБабаджанов Ш.У., Улахияне А.</string>
+    <string name="btn_enter_secret">Войти в защищённую зону</string>
+    <string name="hint_secret">Конфиденциальная информация</string>
+    <string name="btn_back">Назад</string>
+</resources>
