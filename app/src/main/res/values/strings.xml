@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab4</string>
+    <string name="txt_main">MainActivity</string>
+    <string name="txt_btn_change_act">Перейти</string>
+    <string name="txt_plainText">Введите текст</string>
+    <string name="txt_act2">Activity 2</string>
+</resources>
