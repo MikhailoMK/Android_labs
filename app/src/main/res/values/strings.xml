@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Lab6</string>
+    <string name="students">Кузьмин М.Д., Кузьмин К.Д., Бабаджанов Ш.У., Улахияне А.</string>
+    <string name="title_login">Вход в базу данных</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_enter">Войти</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_surname">Фамилия</string>
+    <string name="btn_write">Записать</string>
+    <string name="btn_read">Читать</string>
+    <string name="btn_clear">Очистить</string>
+    <string name="hint_extra">Доп. значение (SharedPreferences)</string>
+    <string name="btn_save_extra">Сохранить значение</string>
+    <string name="hint_new_password">Новый пароль</string>
+    <string name="btn_change_password">Сменить пароль</string>
+</resources>
