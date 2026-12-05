@@ -2,24 +2,28 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical">
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
 
     <Button
         android:id="@+id/frag1Btn"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:onClick="btnChecker1"
-        android:text="@string/fragment1"/>
+        android:text="@string/fragment1" />
 
     <Button
         android:id="@+id/frag2Btn"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:onClick="btnChecker2"
-        android:text="@string/fragment2"/>
+        android:text="@string/fragment2" />
 
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/fragmentContainerView"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"/>
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_weight="1" />
 </LinearLayout>

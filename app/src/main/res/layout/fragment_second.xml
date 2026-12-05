@@ -9,5 +9,7 @@
         android:layout_height="match_parent"
         android:gravity="center"
         android:text="МИБ-2512"
-        android:textSize="24sp"/>
+        android:textColor="@android:color/black"
+        android:textSize="24sp"
+        android:textStyle="bold" />
 </FrameLayout>
